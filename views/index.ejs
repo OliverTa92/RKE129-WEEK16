@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minu CV</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/8a34f6be61.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>CV</h1>
+
+            <div class="profile-header">
+                <div class="profile-image">
+                    <img src="images/1.jpg" alt="profile photo" class="cv-photo">
+                </div>
+
+                <div class="profile-info">
+                    <h2 class="profile-name"><%= person.nimi %></h2>
+                    <p class="profile-role"><%= person.amet %></p>
+
+                    <div class="contact-field">
+                        <h2 class="profile-Form">Kontakt</h2>
+                        <textarea id="Contact" readonly><%= person.kontakt %></textarea>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="main">
+            <form class="cv-form">
+
+                <div class="cv-section">
+                    <h2 class="main-title">Haridus</h2>
+                    <textarea id="haridus" readonly><%= person.haridus %></textarea>
+                </div>
+
+                <div class="cv-section">
+                    <h2 class="main-title">Töökogemus</h2>
+                    <textarea id="töökogemus" readonly><%= person.töökogemus %></textarea>
+                </div>
+
+                <div class="cv-section">
+                    <h2 class="main-title">Lisakompetentsid ja kvalifikatsioonid</h2>
+                    <div class="skills-section">
+                        <textarea id="lisakompetentsid1" readonly><%= (person.lisakompetentsid && person.lisakompetentsid[0]) ? person.lisakompetentsid[0] : "" %></textarea>
+                        <textarea id="lisakompetentsid2" readonly><%= (person.lisakompetentsid && person.lisakompetentsid[1]) ? person.lisakompetentsid[1] : "" %></textarea>
+                    </div>
+                </div>
+
+                <div class="cv-section">
+                    <h2 class="main-title">
+                        Soovitused ja lisainfo <span class="optional"></span>
+                    </h2>
+                    <textarea id="soovitused" readonly><%= person.soovitused %></textarea>
+                </div>
+
+                <div class="submit-container">
+                    <button type="submit" class="submit-btn">Edasta</button>
+                </div>
+
+            </form>
+        </section>
+
+        <footer>
+            <hr>
+
+            <div class="social-media">
+                <ul class="social-media-list">
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-square-youtube"></i></a></li>
+                </ul>
+            </div>
+
+            <hr>
+
+            <div class="contact-links">
+                <ul class="contact-link-list">
+                    <li><a href="#">About me</a></li>
+                    <li><a href="#">Contact me</a></li>
+                    <li><a href="#">Terms of use</a></li>
+                </ul>
+            </div>
+
+            <div class="copyright">
+                <span>2025 &#169;</span>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+    <script src="profile.js"></script>
+</body>
+</html>
+

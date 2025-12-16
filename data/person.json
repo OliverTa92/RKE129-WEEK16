@@ -1,0 +1,15 @@
+{
+  "nimi": "Oliver Tamm",
+  "amet": "KMT tudeng",
+  "kontakt": "oliver.tamm@mail.ee \n56 123 123",
+
+  "haridus": "Tallinna Tehnikaülikool",
+  "töökogemus": "puudub",
+
+  "lisakompetentsid": [
+    "HTML, CSS, JavaScript",
+    "Git, Figma"
+  ],
+
+  "soovitused": "test"
+}
